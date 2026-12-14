@@ -189,5 +189,6 @@ Feedstock Maintainers
 
 * [@hoechenberger](https://github.com/hoechenberger/)
 * [@kastman](https://github.com/kastman/)
+* [@mpcabd](https://github.com/mpcabd/)
 * [@mrakitin](https://github.com/mrakitin/)
 
